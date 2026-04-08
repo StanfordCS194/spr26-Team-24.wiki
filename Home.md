@@ -4,7 +4,7 @@
 
 **Team Name:** Nexa
 
-**Theme Music:** [“Impulse Voices” – Plini](https://open.spotify.com/track/5rTkosDj3SctQghimtqYXz?si=TbpJ4z6uTyaWUdgvc8Obqw): complex yet controlled like well-architected software
+**Theme Music:** This was filled for grading purposes. Then Mona changed groups, so team can decide on different music.
 
 ---
 
