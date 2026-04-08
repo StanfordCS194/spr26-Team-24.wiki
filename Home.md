@@ -18,10 +18,6 @@
 <table>
   <tr>
     <td align="center">
-      <img src="https://monaanvari.github.io/Portfolio.github.io/images/profile.PNG" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
-      <b>Mona Anvari</b>
-    </td>
-    <td align="center">
       <img src="photo_keith.jpg" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
       <b>Keith Tawe Vhurumuku</b>
     </td>
@@ -48,7 +44,6 @@
 | Neil Shen| Front-end, product management| Team-oriented, hardworking | Working together to build an interesting project| Technical skills | neilshen@stanford.edu|
 | Elias Chikwanda | Full Stack Web (Spring Boot, Angular, PostgreSQL, Docker) | detail-oriented, curious, collaborative | Distributed systems, scalable cloud architecture, and deeper ML/systems integration |  Limited experience with large-scale production deployment and frontend design | eliaschi@stanford.edu |
 | David Lu | Full Stack (react js, postgresql, nosql) | Curious, Hard working, Collaborative | Need finding high quality product and building for value | limited experience with building production systems | davidlu7@stanford.edu |
-| Mona Anvari|Machine Learning, NLP, Python, AI systems, Full-stack Development(JavaScript, React, Node) , Python, C/C++, Robot autonomy, Statistical analysis, Research & technical writing|Deliberate thinker, big-picture oriented, interdisciplinary, strong written communicator|Hardware integration, rapid prototyping, CAD/physical systems, project Management|Prefers deliberate, asynchronous processing over on-the-spot decisions; not a weakness in output quality — often yields more thorough results — but requires team awareness around meeting structure and decision timelines|monaavr@stanford.edu|
 
 ## AREAS OF EXPERTISE
 
