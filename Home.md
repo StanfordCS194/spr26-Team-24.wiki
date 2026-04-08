@@ -39,7 +39,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Keith Tawe Vhurumuku | Embedded Systems, FPGA/Digital Design, Computer Architecture, Full-Stack Web (Next.js/TypeScript), Verilog, C, Python, iOS Dev | Hardworking, Self-directed, Teaching-oriented | Intersection of hardware design and intelligent systems | AR/VR, UI/UX Design | tawekith@stanford.edu |
 | Neil Shen| Front-end, product management| Team-oriented, hardworking | Working together to build an interesting project| Technical skills | neilshen@stanford.edu|
-| Member 3 | | TBD | TBD | TBD | TBD | TBD |
+| Elias Chikwanda | | Full Stack Web (Spring Boot, Angular, PostgreSQL, Docker) |  | detail-oriented, curious, collaborative | Limited experience with large-scale production deployment and frontend design | eliaschi@stanford.edu |
 | Member 4 | | TBD | TBD | TBD | TBD | TBD |
 | Mona Anvari|Machine Learning, NLP, Python, AI systems, Full-stack Development(JavaScript, React, Node) , Python, C/C++, Robot autonomy, Statistical analysis, Research & technical writing|Deliberate thinker, big-picture oriented, interdisciplinary, strong written communicator|Hardware integration, rapid prototyping, CAD/physical systems, project Management|Prefers deliberate, asynchronous processing over on-the-spot decisions; not a weakness in output quality — often yields more thorough results — but requires team awareness around meeting structure and decision timelines|monaavr@stanford.edu|
 
