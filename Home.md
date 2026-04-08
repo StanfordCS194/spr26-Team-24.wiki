@@ -3,7 +3,7 @@
 <!-- Insert team logo here -->
 
 **Team Name:** Nexa
-**Theme Music:** [Insert song title here](INSERT_LINK_HERE)
+**Theme Music:** [“Impulse Voices” – Plini](https://open.spotify.com/track/5rTkosDj3SctQghimtqYXz?si=TbpJ4z6uTyaWUdgvc8Obqw)
 
 ---
 
