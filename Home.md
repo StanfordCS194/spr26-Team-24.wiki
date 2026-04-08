@@ -28,6 +28,8 @@
     <td align="center">
       <img src="https://github.com/user-attachments/assets/ab019d9b-cd16-4711-ae2c-734ea5ec511e" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
       <b>Neil Shen</b>
+<img width="128" height="141" alt="Screenshot 2026-04-08 at 12 23 45 PM" src="https://github.com/user-attachments/assets/6b3e0ddb-2331-4d64-a32f-4f2133276e35" />
+
     </td>
 <td align="center">
 <img width="196" height="228" alt="Screenshot 2026-04-08 at 12 23 21 PM" src="https://github.com/user-attachments/assets/29dd3382-d82a-4569-af6d-60e345b1caf3" />
