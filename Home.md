@@ -17,7 +17,7 @@
 
 | Member | Photo | Skills / Expertise | Personal Traits | Desired Growth | Gaps / Weaknesses | Email (@stanford.edu) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Keith Tawe Vhurumuku | <!-- photo --> | Embedded Systems, FPGA/Digital Design, Computer Architecture, Full-Stack Web (Next.js/TypeScript), Verilog, C, Python, iOS Dev | Hardworking, Self-directed, Teaching-oriented | Intersection of hardware design and intelligent systems | AR/VR, UI/UX Design | TBD |
+| Keith Tawe Vhurumuku | <!-- photo --> | Embedded Systems, FPGA/Digital Design, Computer Architecture, Full-Stack Web (Next.js/TypeScript), Verilog, C, Python, iOS Dev | Hardworking, Self-directed, Teaching-oriented | Intersection of hardware design and intelligent systems | AR/VR, UI/UX Design | tawekith@stanford.edu |
 | Member 2 | | TBD | TBD | TBD | TBD | TBD |
 | Member 3 | | TBD | TBD | TBD | TBD | TBD |
 | Member 4 | | TBD | TBD | TBD | TBD | TBD |
