@@ -29,6 +29,14 @@
       <img src="https://github.com/user-attachments/assets/ab019d9b-cd16-4711-ae2c-734ea5ec511e" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
       <b>Neil Shen</b>
     </td>
+
+    <td align="center">
+      <img src="https://github.com/eliaschikwanda/eliaschikwanda.github.io/blob/main/assets/elias_chikwanda_prof_pic.png" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
+      <b>Elias Chikwanda</b>
+    </td>
+
+
+
   </tr>
 </table>
 
