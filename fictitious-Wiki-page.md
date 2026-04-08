@@ -1,0 +1,1 @@
+This is a fictitious Wiki page. You now know nothing new about this project other than the fact that the team made fictitious Wiki pages to learn to work with Github Wikis. 
