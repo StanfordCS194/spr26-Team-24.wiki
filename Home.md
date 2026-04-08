@@ -26,6 +26,10 @@
       <b>Keith Tawe Vhurumuku</b>
     </td>
     <td align="center">
+      <img src="photo_keith.jpg" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
+      <b>Keith Tawe Vhurumuku</b>
+    </td>
+    <td align="center">
       <img src="https://github.com/user-attachments/assets/ab019d9b-cd16-4711-ae2c-734ea5ec511e" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
       <b>Neil Shen</b>
     </td>
