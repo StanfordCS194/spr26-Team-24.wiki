@@ -26,7 +26,7 @@
       <b>Keith Tawe Vhurumuku</b>
     </td>
     <td align="center">
-      <img src="photo_keith.jpg" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
+      <img src="https://github.com/eliaschikwanda/eliaschikwanda.github.io/blob/main/assets/elias_chikwanda_prof_pic.png" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
       <b>Elias Chikwanda</b>
     </td>
     <td align="center">
