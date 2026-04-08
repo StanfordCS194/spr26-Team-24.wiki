@@ -21,7 +21,7 @@
 | Member 2 | | TBD | TBD | TBD | TBD | TBD |
 | Member 3 | | TBD | TBD | TBD | TBD | TBD |
 | Member 4 | | TBD | TBD | TBD | TBD | TBD |
-| Member 5 | | TBD | TBD | TBD | TBD | TBD |
+| Mona Anvari|![alt](https://monaanvari.github.io/Portfolio.github.io/images/profile.PNG)|Machine Learning, NLP, Python, AI systems, Full-stack Development(JavaScript, React, Node) , Python, C/C++, Robot autonomy, Statistical analysis, Research & technical writing|Deliberate thinker, big-picture oriented, interdisciplinary, strong written communicator,|Hardware integration, rapid prototyping, CAD/physical systems, project Management|Prefers deliberate, asynchronous processing over on-the-spot decisions; not a weakness in output quality — often yields more thorough results — but requires team awareness around meeting structure and decision timelines|monaavr@stanford.edu|
 
 ## AREAS OF EXPERTISE
 
