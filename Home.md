@@ -30,8 +30,10 @@
       <b>Neil Shen</b>
     </td>
 <td align="center">
+<img width="196" height="228" alt="Screenshot 2026-04-08 at 12 23 21 PM" src="https://github.com/user-attachments/assets/29dd3382-d82a-4569-af6d-60e345b1caf3" />
+
       <img src="https://github.com/user-attachments/assets/ab019d9b-cd16-4711-ae2c-734ea5ec511e" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
-      <b>Neil Shen</b>
+      <b>David Lu</b>
     </td>
   </tr>
 </table>
