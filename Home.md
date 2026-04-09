@@ -20,9 +20,15 @@
     <td align="center">
   <img
     src="https://raw.githubusercontent.com/tkflare1/tkflare1.github.io/main/assets/my_image.JPG"
-    width="120"
-    height="120"
-    style="border-radius:50%; object-fit:cover; object-position:50% 20%; display:block;"
+    alt="Keith Tawe Vhurumuku"
+    style="
+      width:120px;
+      height:120px;
+      border-radius:50%;
+      object-fit:cover;
+      object-position:50% 20%;
+      display:block;
+    "
   ><br>
   <b>Keith Tawe Vhurumuku</b>
 </td>
