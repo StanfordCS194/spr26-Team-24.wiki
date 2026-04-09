@@ -16,24 +16,24 @@
 ## TEAM MEMBERS
 
 <table>
-  <tr>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/tkflare1/tkflare1.github.io/main/assets/my_image.JPG" width="120" height="120" style="border-radius: 50%; object-fit: cover; object-position: 50% 20%;"><br>
-      <b>Keith Tawe Vhurumuku</b>
-    </td>
-   
-    <td align="center">
-      <img src="https://github.com/eliaschikwanda/eliaschikwanda.github.io/blob/main/assets/elias_chikwanda_prof_pic.png" width="120" height="50%" style="border-radius: 50%; object-fit: cover;"><br>
-      <b>Elias Chikwanda</b>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/ab019d9b-cd16-4711-ae2c-734ea5ec511e" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
-      <b>Neil Shen</b>
-    </td>
-<td align="center"><img width="128" height="141" alt="Screenshot 2026-04-08 at 12 23 45 PM" src="https://github.com/user-attachments/assets/6b3e0ddb-2331-4d64-a32f-4f2133276e35" />
-      <b>David Lu</b>
-    </td>
-  </tr>
+<tr>
+<td align="center">
+<img src="https://raw.githubusercontent.com/tkflare1/tkflare1.github.io/main/assets/my_image.JPG" width="120" height="120" style="border-radius: 50%; object-fit: cover; object-position: 50% 20%;"><br>
+<b>Keith Tawe Vhurumuku</b>
+</td>
+<td align="center">
+<img src="https://github.com/eliaschikwanda/eliaschikwanda.github.io/blob/main/assets/elias_chikwanda_prof_pic.png" width="120" height="50%" style="border-radius: 50%; object-fit: cover;"><br>
+<b>Elias Chikwanda</b>
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/ab019d9b-cd16-4711-ae2c-734ea5ec511e" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
+<b>Neil Shen</b>
+</td>
+<td align="center">
+<img width="128" height="141" alt="Screenshot 2026-04-08 at 12 23 45 PM" src="https://github.com/user-attachments/assets/6b3e0ddb-2331-4d64-a32f-4f2133276e35">
+<b>David Lu</b>
+</td>
+</tr>
 </table>
 
 
