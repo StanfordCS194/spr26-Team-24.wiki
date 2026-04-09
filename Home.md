@@ -18,7 +18,9 @@
 <table>
 <tr>
 <td align="center">
-<img src="https://raw.githubusercontent.com/tkflare1/tkflare1.github.io/main/assets/my_image.JPG" width="120" height="120" style="border-radius: 50%; object-fit: cover; object-position: 50% 20%;"><br>
+<span style="display:inline-block; width:120px; height:120px; border-radius:50%; overflow:hidden;">
+<img src="https://raw.githubusercontent.com/tkflare1/tkflare1.github.io/main/assets/my_image.JPG" alt="Keith Tawe Vhurumuku" style="height:120px; width:auto; margin-left:-16px; display:block;">
+</span><br>
 <b>Keith Tawe Vhurumuku</b>
 </td>
 <td align="center">
