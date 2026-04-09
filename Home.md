@@ -22,7 +22,7 @@
     src="https://raw.githubusercontent.com/tkflare1/tkflare1.github.io/main/assets/my_image.JPG"
     width="120"
     height="120"
-    style="border-radius:50%; object-fit:cover; object-position:50% 20%;"
+    style="border-radius:50%; object-fit:cover; object-position:50% 20%; display:block;"
   ><br>
   <b>Keith Tawe Vhurumuku</b>
 </td>
