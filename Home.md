@@ -18,7 +18,7 @@
 <table>
 <tr>
 <td align="center">
-<img src="my_image_face.JPG" width="120" height="120" alt="Keith Tawe Vhurumuku"><br>
+<img src="my_image_face.png" width="120" height="120" alt="Keith Tawe Vhurumuku"><br>
 <b>Keith Tawe Vhurumuku</b>
 </td>
 <td align="center">
