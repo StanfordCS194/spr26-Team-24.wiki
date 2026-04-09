@@ -17,8 +17,8 @@
 
 <table>
   <tr>
-     <td align="center">
-     <img src='my_image.jpg" width="120" height="50%" style="border-radius: 50%; object-fit: cover;"><br>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/tkflare1/tkflare1.github.io/main/assets/my_image.JPG" width="120" height="120" style="border-radius: 50%; object-fit: cover; object-position: 50% 20%;"><br>
       <b>Keith Tawe Vhurumuku</b>
     </td>
    
