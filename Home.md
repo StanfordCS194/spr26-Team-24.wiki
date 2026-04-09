@@ -18,9 +18,14 @@
 <table>
   <tr>
     <td align="center">
-      <img src="https://github.com/tkflare1/tkflare1.github.io/blob/main/assets/my_image.JPG" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
-      <b>Keith Tawe Vhurumuku</b>
-    </td>
+  <img
+    src="https://raw.githubusercontent.com/tkflare1/tkflare1.github.io/main/assets/my_image.JPG"
+    width="120"
+    height="120"
+    style="border-radius:50%; object-fit:cover; object-position:50% 20%;"
+  ><br>
+  <b>Keith Tawe Vhurumuku</b>
+</td>
     <td align="center">
       <img src="https://github.com/eliaschikwanda/eliaschikwanda.github.io/blob/main/assets/elias_chikwanda_prof_pic.png" width="120" height="50%" style="border-radius: 50%; object-fit: cover;"><br>
       <b>Elias Chikwanda</b>
