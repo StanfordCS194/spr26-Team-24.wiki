@@ -27,7 +27,6 @@
       border-radius:50%;
       object-fit:cover;
       object-position:50% 20%;
-      display:block;
     "
   ><br>
   <b>Keith Tawe Vhurumuku</b>
