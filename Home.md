@@ -17,8 +17,9 @@
 
 <table>
   <tr>
-     <td align="my_image.jpg" width="120" height="50%" style="border-radius: 50%; object-fit: cover;"><br>
-      <b>Keith Tawe Vhurrumuku</b>
+     <td align="center">
+     <img src='my_image.jpg" width="120" height="50%" style="border-radius: 50%; object-fit: cover;"><br>
+      <b>Keith Tawe Vhurumuku</b>
     </td>
    
     <td align="center">
