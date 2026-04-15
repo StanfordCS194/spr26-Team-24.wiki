@@ -33,6 +33,10 @@
 <img width="128" height="141" alt="Screenshot 2026-04-08 at 12 23 45 PM" src="https://github.com/user-attachments/assets/6b3e0ddb-2331-4d64-a32f-4f2133276e35">
 <b>David Lu</b>
 </td>
+<td align="center">
+<img src="profileimage.jpeg" width="120" height="120" style="border-radius: 50%; object-fit: cover;"><br>
+<b>Sarah Hashash</b>
+</td>
 </tr>
 </table>
 
