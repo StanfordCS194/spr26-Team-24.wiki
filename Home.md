@@ -66,7 +66,9 @@ Nexa is a mobile-first web app that simplifies reporting neighborhood issues to 
 
 ## GAPS WE NEED TO FILL
 
-- TBD — to be updated as team forms
+- UI/UX Design
+- GIS / Geospatial Data experience
+- DevOps
 
 ## TEAM COMMUNICATION
 
