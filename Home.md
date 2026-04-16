@@ -4,7 +4,11 @@
 
 **Team Name:** Nexa
 
-**Theme Music:** This was filled for grading purposes. Then Mona changed groups, so team can decide on different music.
+**Team Logo:** <p align="center">
+  <img src="nexalogo.png" alt="Nexa Team Logo" width="200">
+</p>
+
+**Theme Music:**  "Awake" — Tycho. This was filled for grading purposes. Then Mona changed groups, so team can decide on different music.
 
 ---
 
