@@ -1,3 +1,3 @@
 - [Home](Home)
 - [Product Requirements Document](PRD)
-- [Fictitious page ‐ Sarah]
+- [[Fictitious page ‐ Sarah]]
