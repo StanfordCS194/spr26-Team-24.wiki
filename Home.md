@@ -75,6 +75,7 @@ Nexa is a mobile-first web app that simplifies reporting neighborhood issues to 
 - **Slack:** [Insert Slack link here](INSERT_LINK_HERE)
 - **Email group:** [Insert team email or contact method here](mailto:INSERT_EMAIL_HERE)
 - **Repository:** [spr26-Team-24](https://github.com/StanfordCS194/spr26-Team-24)
+- **iMessage**: Group chat
 
 ## THEME
 
