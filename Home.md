@@ -14,7 +14,7 @@
 
 ## SYNOPSIS
 
-*Insert project synopsis here.*
+Nexa is a mobile-first web app that simplifies reporting neighborhood issues to local government. Users submit a photo, voice note, or text description of a problem (e.g., a pothole, illegal dumping, vehicle emissions), and the system uses AI to classify the issue, determine the responsible agency based on GPS and jurisdictional data, and complete the appropriate intake form on their behalf. Reports are stored in a personal dashboard with status tracking so users can follow up without starting from scratch.
 
 ---
 ## TEAM MEMBERS
@@ -53,6 +53,7 @@
 | Neil Shen| Front-end, product management| Team-oriented, hardworking | Working together to build an interesting project| Technical skills | neilshen@stanford.edu|
 | Elias Chikwanda | Full Stack Web (Spring Boot, Angular, PostgreSQL, Docker) | detail-oriented, curious, collaborative | Distributed systems, scalable cloud architecture, and deeper ML/systems integration |  Limited experience with large-scale production deployment and frontend design | eliaschi@stanford.edu |
 | David Lu | Full Stack (react js, postgresql, nosql) | Curious, Hard working, Collaborative | Need finding high quality product and building for value | limited experience with building production systems | davidlu7@stanford.edu |
+| Sarah Hashash | Web Development, AI/ML | Self-driven, Hardworking, Collaborative | Building useful products and learning more about full-stack development | Frontend design, large-scale deployment | shashash@stanford.edu |
 
 ## AREAS OF EXPERTISE
 
