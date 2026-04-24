@@ -4,7 +4,7 @@
 
 ## 1\. Target Audience & Rationale, Who is the desperate user?
 
-Desperate user: everyday residents who notice civic issues (potholes, broken streetlights, illegal dumping, graffiti, etc.) in their own neighborhoods and are frustrated by the current reporting channels.
+Desperate user: everyday residents who notice civic issues (potholes, roadkill, broken streetlights, illegal dumping, graffiti, etc.) in their own neighborhoods and are frustrated by the current reporting channels.
 
 We considered two alternative targets and rejected both as primary:
 
@@ -34,9 +34,9 @@ The combination mattered: interviews told us *why* people don't report, the surv
 ## 3\. Volume of real-time interactions
 
 - Survey \+ prototype test: 15 target-audience respondents (all everyday residents, non-Nexa-affiliated).  
-- Informal 1:1 interviews: 3 interviewees, all graduate students.
+- Informal 1:1 interviews: 11 interviewees, three graduate students.
 
-Total target-audience touchpoints: **15 instrumented \+ 3 qualitative**.
+Total target-audience touchpoints: **15 instrumented \+ 11 qualitative**.
 
 ---
 
