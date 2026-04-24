@@ -1,3 +1,4 @@
 - [Home](Home)
 - [Product Requirements Document](PRD)
+- [Customer Discovery Summary](Customer-Discovery-Summary)
 - [[Fictitious page ‐ Sarah]]
