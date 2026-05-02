@@ -1,6 +1,5 @@
 <html><head></head><body><h1>Measure For Success: Nexa</h1>
-<p><strong>Team 24, Stanford CS194, Spring 2026</strong>
-<strong>Last updated:</strong> May 2, 2026</p>
+
 <p>This document defines the OKRs and KPIs used to measure Nexa's progress through the spring quarter..</p>
 <h2>Score Key</h2>
 
