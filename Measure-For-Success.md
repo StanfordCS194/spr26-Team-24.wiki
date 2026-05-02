@@ -1,6 +1,5 @@
 <html><head></head><body><h1>Measure For Success: Nexa</h1>
-
-<p>This document defines the OKRs and KPIs used to measure Nexa's progress through the spring quarter..</p>
+<p>This document defines the OKRs and KPIs used to measure Nexa's progress through the spring quarter.</p>
 <h2>Score Key</h2>
 
 Score | Meaning
