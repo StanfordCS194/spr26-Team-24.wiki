@@ -1,5 +1,4 @@
-# Measure For Success: Nexa
- 
+
 This document defines the OKRs and KPIs used to measure Nexa's progress through the spring quarter.
  
 ## Score Key
