@@ -41,44 +41,52 @@ If testers ask about these features, we capture the request as signal about user
 
 ## 3) Testing Goals and Hypotheses 
 
-### Goal A - Basic required functionality
+Each hypothesis below is paired with a **measurement method** and a **decision rule** so results translate directly into product action.
 
-- Verify users can complete register/login/logout.
-- Verify users can submit a report using:
-  - text only
-  - image only
-  - text + image
+### Goal A — Core functional completion
+ 
+Verify users can complete the critical path: register, login, logout, and submit a report across three input modes (text only, image only, text plus image).
+ 
+**Hypothesis A1:** At least 80% of testers complete one full report submission without facilitator intervention.
+ 
+- *Measure:* binary completion per tester, logged by recorder.
+- *Decision rule:* if completion is below 80%, new feature work pauses until it is fixed.
 
-**Hypothesis A1:** At least 80% of testers complete one report submission without facilitator help.
+### Goal B — UX clarity of the end-to-end workflow
+ 
+Validate that users understand the full report flow as a connected sequence from landing page through confirmation, and surface mismatches between the user's mental model and what the app actually does at each stage.
+ 
+**Hypothesis B1:** At least 70% of testers move through the workflow without backtracking more than once, and can describe the overall flow in their own words at the end of the session (what they did, in what order, and what they expect to happen next).
+ 
+- *Measure:* recorder tracks backtrack events (clicking back, restarting a step, asking "wait, where am I?").
+- *Decision rule:* if fewer than 70% give a coherent walkthrough, we prioritize a structural fix.
 
-### Goal B - UX clarity
+### Goal C — Core value proposition
+ 
+Validate that users see real-world utility after completing one submission, and assess whether the multi-LLM comparison panel adds to or subtracts from confidence.
+ 
+**Hypothesis C1:** Median rating of at least 4 out of 5 on "Would you use this to report a local issue?"
+ 
+- *Measure:* Likert item on the post-session Google Form.
+- *Decision rule:* if median is below 4 diagnose why.
 
-- Validate if users understand the 3-step report flow.
-- Identify where users hesitate or backtrack.
+### Goal D — Performance and resilience
+ 
+Check responsiveness and error behavior during real usage, especially around image upload and classification, denied geolocation, and poor network conditions.
+ 
+**Hypothesis D1:** Classification and submit feedback remain understandable to the user even when API errors occur.
+ 
+- *Measure:* recorder notes whether the tester can articulate what the app is doing (or what went wrong) during any classification or submit delay or error observed in the session.
+- *Decision rule:* if any tester cannot tell whether the system is working, waiting, or failed, the loading and error copy is treated as a priority fix before the next milestone.
 
-**Hypothesis B1:** Most users can describe what happens after submission in their own words.
-
-### Goal C - Core value proposition
-
-- Validate if users feel "this would be useful in real life" after seeing classification + city form link + dashboard.
-- Assess whether multi-LLM comparison panel adds or subtracts from confidence.
-
-**Hypothesis C1:** Users rate value >= 4/5 when asked: "Would you use this to report a local issue?"
-
-### Goal D - Performance and resilience
-
-- Check responsiveness during real usage (especially image upload/classification).
-- Check behavior with denied geolocation and poor network.
-
-**Hypothesis D1:** Classification + submit feedback remains understandable even if API errors occur.
-
-### Goal E - New features
-
-- Validate address autocomplete: do suggestions appear when typing? Is the dropdown clear?
-- Validate city form lookup: does the "Where to submit" card make sense? Do users understand Nexa doesn't submit to the city site?
-- Validate dashboard deletion: is the two-step Delete → Confirm flow intuitive?
-
-**Hypothesis E1:** Users can locate and use autocomplete, city form link, and delete without facilitator guidance.
+### Goal E — Newly added features (autocomplete, city form link, dashboard deletion)
+ 
+Validate that recently shipped features are discoverable and intuitive: address autocomplete suggestions, the "Where to submit" city form card, and the two-step dashboard deletion flow.
+ 
+**Hypothesis E1:** At least 80% of testers locate and use each of the three features (autocomplete, city form link, delete) without facilitator guidance.
+ 
+- *Measure:* per-feature binary discoverability flag per tester.
+- *Decision rule:* any feature that falls below 80% discoverability gets a copy or affordance fix before launch.
 
 ---
 
