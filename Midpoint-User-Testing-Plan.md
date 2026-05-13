@@ -12,7 +12,7 @@ This plan defines how we will run midpoint user testing for **Nexa** and how we 
 
 ## 2) Build Snapshot (What Is Testable Right Now)
 
-Based on the current codebase (deployed on Vercel, backed by Neon Postgres), we should test the flows that are implemented:
+Flows currently implemented and in scope for testing (deployed on Vercel, backed by Neon Postgres):
 
 - Landing page at `/`
 - Register and login at `/register` and `/login`
@@ -35,7 +35,7 @@ Based on the current codebase (deployed on Vercel, backed by Neon Postgres), we 
 - Admin/moderation tools
 - Real agency dispatch/integration lifecycle (Nexa surfaces the city form link but does not post to it)
 
-If testers ask for these, capture as feedback. We will not treat their absence as a bug unless we already thought we had implemented the feature.
+If testers ask about these features, we capture the request as signal about user expectations. We will not treat their absence as a bug unless we already believed the feature was implemented.
 
 ---
 
