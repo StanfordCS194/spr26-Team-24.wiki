@@ -223,7 +223,7 @@ Then three Likert items (1–5) on the Google Form: ease of use, confidence the 
 
 ---
 
-## 8) Lightweight A/B Tests We Can Run At Midpoint
+## 8) A/B Tests We Can Run At Midpoint
 
 Because this build has a single implemented flow, we will run **process A/B tests** (not code-branch A/B) during sessions:
 
@@ -245,7 +245,7 @@ Because this build has a single implemented flow, we will run **process A/B test
 
 ## 9) Feedback Capture Method (Single Source of Truth)
 
-We will capture all actionable feedback as **GitHub Issues** during sessions.
+All actionable feedback is captured as **GitHub Issues** during the session. Google Form responses provide quantitative ratings; GitHub is where we track work.
 
 ### Required issue labels
 
@@ -321,13 +321,10 @@ Immediately after testing:
 
 ---
 
-## 12) Deliverables Mapping (What We Submit)
+## 12) Deliverables 
 
-1. **Wiki test plan** (this document, adapted to wiki format)
+1. **Wiki test plan** (this document)
 2. **Linked feedback evidence**:
    - GitHub issue list filtered by `midpoint-testing`
    - brief wiki summary of patterns and priorities
 
-This directly satisfies the assignment requirement for both:
-- a high-quality test plan, and
-- actionable, organized results from user feedback.
