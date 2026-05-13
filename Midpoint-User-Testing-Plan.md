@@ -12,7 +12,7 @@ Secondary question: **Do users perceive clear value after submission, or do they
 
 ## 2) Build Snapshot (What Is Testable Right Now)
 
-Based on the current codebase, we should test the flows that are actually implemented:
+Based on the current codebase, we should test the flows that are implemented:
 
 - Landing page at `/`
 - Register and login at `/register` and `/login`
@@ -31,11 +31,11 @@ Based on the current codebase, we should test the flows that are actually implem
 - Admin/moderation tools
 - Real agency dispatch/integration lifecycle
 
-If testers ask for these, capture as feedback; do **not** treat as a bug unless the UI explicitly claims the feature exists now.
+If testers ask for these, capture as feedback. We will not treat their absence as a bug unless we already thought we had implemented the feature.
 
 ---
 
-## 3) Testing Goals and Hypotheses
+## 3) Testing Goals and Hypotheses 
 
 ### Goal A - Basic required functionality
 
@@ -47,7 +47,7 @@ If testers ask for these, capture as feedback; do **not** treat as a bug unless 
 
 **Hypothesis A1:** At least 80% of testers complete one report submission without facilitator help.
 
-### Goal B - UX clarity
+### Goal B - UX clarity (
 
 - Validate if users understand the 3-step report flow.
 - Identify where users hesitate or backtrack.
@@ -76,6 +76,7 @@ If testers ask for these, capture as feedback; do **not** treat as a bug unless 
 - **Facilitator roles:**
   - Facilitator: introduces tasks, keeps time, intervenes only when needed
   - Recorder: logs observations and creates GitHub issues live
+  - Surveyor: provides the Google Form feedback form and verifies it has been filled out
 - **Midpoint setup:** keep this plan open on a nearby screen (or printed copy)
 
 ---
