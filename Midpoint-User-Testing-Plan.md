@@ -4,9 +4,9 @@
 
 This plan defines how we will run midpoint user testing for **Nexa** and how we will convert feedback into actionable product work.
 
-Primary question: **Can a first-time user successfully understand Nexa, authenticate, and submit a civic issue report with confidence?**
+**Primary research question:** Can a first-time user understand what Nexa is for, authenticate, and submit a civic issue report with confidence, without facilitator help?
 
-Secondary question: **Do users perceive clear value after submission — including the AI classification comparison, official city form link, and dashboard history?**
+**Secondary research question:** Do users perceive clear value after submission, including the AI classification comparison, the official city form link, and the dashboard history? If not, what is the minimum change needed to close the expectation gap before launch?
 
 ---
 
