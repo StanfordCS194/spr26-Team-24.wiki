@@ -219,10 +219,7 @@ Ask 3 quick questions:
 2. "What gave you the most confidence?"
 3. "If we changed one thing before launch, what should it be?"
 
-Rate (1-5):
-- ease of use
-- confidence report was actually filed
-- likelihood of real-world usage
+Then three Likert items (1–5) on the Google Form: ease of use, confidence the report was filed, likelihood of real-world use.
 
 ---
 
@@ -235,14 +232,14 @@ Because this build has a single implemented flow, we will run **process A/B test
 - **A:** Start user at `/` and ask them to find report flow naturally
 - **B:** Start user directly at `/report`
 
-**Learn:** Is landing-page messaging helping or adding friction?
+*Learn:* is the landing page net-helpful or adding friction before the core action?
 
 ### A/B Test 2 - Assistance level
 
-- **A:** No hints unless blocked >90 sec
-- **B:** One proactive orientation hint before Task 3
+- **A:** No hints unless blocked for more than 90 seconds.
+- **B:** One proactive orientation hint before Task 3.
 
-**Learn:** Is confusion due to UX itself or lack of context?
+*Learn:* is confusion driven by the UX itself, or by missing context that onboarding could supply?
 
 ---
 
