@@ -132,13 +132,13 @@ Validate that recently shipped features are discoverable and intuitive: address 
 
 ### Opening (30-45 sec)
 
-"Thanks for testing Nexa. We are testing the product, not you. Please think out loud as you use the app. If something is confusing, that helps us. We may ask a few quick questions at the end."
+"Thanks for testing Nexa. We are testing the product, not you, so if something is confusing that is information we need. Please think out loud as you go. I will mostly stay quiet and let you explore, and we will chat for a couple of minutes at the end."
 
 ### Intervention policy
 
 - Let tester self-navigate first.
-- If blocked for >90 seconds with no progress, offer one small hint.
-- Record every intervention as a usability issue candidate.
+- If blocked for more than 90 seconds with no progress, offer one minimal hint ("try looking at the top of the page").
+- Every intervention is logged as a usability issue candidate, regardless of severity.
 
 ---
 
