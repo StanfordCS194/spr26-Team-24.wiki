@@ -17,6 +17,11 @@
 Nexa is a mobile-first web app that simplifies reporting neighborhood issues to local government. Users submit a photo, voice note, or text description of a problem (e.g., a pothole, illegal dumping, vehicle emissions), and the system uses AI to classify the issue, determine the responsible agency based on GPS and jurisdictional data, and complete the appropriate intake form on their behalf. Reports are stored in a personal dashboard with status tracking so users can follow up without starting from scratch.
 
 ---
+## CURRENT COURSE DELIVERABLES
+
+- [Midpoint User Testing Plan](Midpoint-User-Testing-Plan)
+
+---
 ## TEAM MEMBERS
 
 <table>

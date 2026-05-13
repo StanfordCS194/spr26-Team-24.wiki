@@ -2,3 +2,4 @@
 - [Product Requirements Document](PRD)
 - [Customer Discovery Summary](Customer-Discovery-Summary)
 - [[Measure for Success]]
+- [Midpoint User Testing Plan](Midpoint-User-Testing-Plan)
