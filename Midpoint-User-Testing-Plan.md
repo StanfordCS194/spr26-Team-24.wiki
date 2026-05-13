@@ -92,12 +92,13 @@ Validate that recently shipped features are discoverable and intuitive: address 
 
 ## 4) Session Logistics
 
-- **Test duration per user:** 8-10 minutes
+- **Duration per tester:** 8–10 minutes for tasks plus 2–3 minutes for debrief.
 - **Target testers:** 5-8 external users (non-team members)
 - **Facilitator roles:**
   - Facilitator: introduces tasks, keeps time, intervenes only when needed
   - Recorder: logs observations and creates GitHub issues live
   - Surveyor: provides the Google Form feedback form and verifies it has been filled out
+- **Bias mitigation:** the facilitator does not answer "is this right?" questions during tasks; they redirect with "what would you do next?" so we measure intuition, not coached behavior.
 - **Midpoint setup:** keep this plan open on a nearby screen (or printed copy)
 
 ---
