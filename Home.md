@@ -14,12 +14,34 @@
 
 ## SYNOPSIS
 
-Nexa is a mobile-first web app that simplifies reporting neighborhood issues to local government. Users submit a photo, voice note, or text description of a problem (e.g., a pothole, illegal dumping, vehicle emissions), and the system uses AI to classify the issue, determine the responsible agency based on GPS and jurisdictional data, and complete the appropriate intake form on their behalf. Reports are stored in a personal dashboard with status tracking so users can follow up without starting from scratch.
+Nexa is a mobile-first web app that simplifies reporting neighborhood issues to local government. Users submit a photo, voice note, or text description of a problem (e.g., a pothole, illegal dumping, vehicle emissions), and the system uses AI to classify the issue, determine the responsible agency based on GPS and jurisdictional data, and surface the official city 311 / Report-an-Issue page. Reports are stored in a personal dashboard with status tracking so users can follow up without starting from scratch.
 
 ---
-## CURRENT COURSE DELIVERABLES
+
+## CURRENT BUILD — WHAT'S LIVE
+
+The production app is deployed on Vercel and backed by Neon Postgres. The following features are implemented and working end-to-end:
+
+| Feature | Description |
+|---|---|
+| **Report wizard** | Three-step flow: Describe → Review → Confirmed. Supports text, photo upload (drag & drop or camera), and GPS location detection. |
+| **Multi-LLM AI classification** | Three providers (OpenAI GPT-4o-mini, Anthropic Claude 3.5 Haiku, Google Gemini 2.0 Flash) classify in parallel. A consensus engine picks the best answer. The review step shows a comparison panel with per-model latency and confidence. |
+| **Address autocomplete** | Google Places suggestions as you type (falls back to Nominatim when no API key). Picking a suggestion sets both the address and GPS coordinates. |
+| **Official city form lookup** | After classification, the review step shows the official city 311 / Report-an-Issue page for the user's location. Nexa never sends data to the external site. |
+| **Dashboard** | Personal report history with status pills, category labels, timestamps, and two-step report deletion (owner-only, server-side auth). |
+| **Auth** | Register, login, logout with JWT sessions. Session-aware navbar. |
+| **PostHog telemetry** | Passive event tracking (`report_classified`, `report_submitted`) and session replays for measuring KPIs. |
+
+**Tech stack:** Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · shadcn/ui · Prisma ORM · PostgreSQL (Neon) · Vercel · GitHub Actions CI
+
+---
+
+## COURSE DELIVERABLES
 
 - [Midpoint User Testing Plan](Midpoint-User-Testing-Plan)
+- [Measure for Success (OKRs / KPIs)](Measure-For-Success)
+- [Customer Discovery Summary](Customer-Discovery-Summary)
+- [PRD (Google Doc)](https://docs.google.com/document/d/1868IhA4hWVl3f8VSJsedoMMf4jTiWY4YOjsLvz5d7tw)
 
 ---
 ## TEAM MEMBERS
@@ -81,7 +103,3 @@ Nexa is a mobile-first web app that simplifies reporting neighborhood issues to 
 - **Email group:** [Insert team email or contact method here](mailto:INSERT_EMAIL_HERE)
 - **Repository:** [spr26-Team-24](https://github.com/StanfordCS194/spr26-Team-24)
 - **iMessage**: Group chat
-
-## THEME
-
-TBD

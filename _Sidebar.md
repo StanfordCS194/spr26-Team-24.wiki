@@ -1,5 +1,5 @@
 - [Home](Home)
 - [Product Requirements Document](PRD)
 - [Customer Discovery Summary](Customer-Discovery-Summary)
-- [[Measure for Success]]
+- [Measure for Success](Measure-For-Success)
 - [Midpoint User Testing Plan](Midpoint-User-Testing-Plan)

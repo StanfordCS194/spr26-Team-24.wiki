@@ -6,30 +6,34 @@ This plan defines how we will run midpoint user testing for **Nexa** and how we 
 
 Primary question: **Can a first-time user successfully understand Nexa, authenticate, and submit a civic issue report with confidence?**
 
-Secondary question: **Do users perceive clear value after submission, or do they expect features not yet implemented (tracking/history/agency follow-through)?**
+Secondary question: **Do users perceive clear value after submission — including the AI classification comparison, official city form link, and dashboard history?**
 
 ---
 
 ## 2) Build Snapshot (What Is Testable Right Now)
 
-Based on the current codebase, we should test the flows that are implemented:
+Based on the current codebase (deployed on Vercel, backed by Neon Postgres), we should test the flows that are implemented:
 
 - Landing page at `/`
 - Register and login at `/register` and `/login`
 - Session state in navbar (`/api/auth/me`)
 - Report wizard at `/report`:
   - Describe issue (text and/or image)
-  - Optional geolocation + reverse geocoding
-  - AI classification step (`/api/reports/classify`)
-  - Final submit (`/api/reports`)
+  - Geolocation detection + reverse geocoding
+  - Address autocomplete with Google Places suggestions (Nominatim fallback)
+  - Multi-LLM AI classification (`/api/reports/classify`) — three providers in parallel with consensus engine
+  - Review step showing AI classification result, comparison panel (per-model latency + confidence), and official city form link
+  - Final submit (`/api/reports`) — persisted to Postgres
   - Confirmation view
+- Dashboard at `/dashboard`:
+  - Personal report history with status pills, category labels, timestamps
+  - Two-step report deletion (owner-only, server-side auth check)
 
 ### Out of scope for midpoint testing (not currently implemented end-to-end)
 
-- Dashboard/history views for submitted reports
 - Profile management/settings
 - Admin/moderation tools
-- Real agency dispatch/integration lifecycle
+- Real agency dispatch/integration lifecycle (Nexa surfaces the city form link but does not post to it)
 
 If testers ask for these, capture as feedback. We will not treat their absence as a bug unless we already thought we had implemented the feature.
 
@@ -47,7 +51,7 @@ If testers ask for these, capture as feedback. We will not treat their absence a
 
 **Hypothesis A1:** At least 80% of testers complete one report submission without facilitator help.
 
-### Goal B - UX clarity (
+### Goal B - UX clarity
 
 - Validate if users understand the 3-step report flow.
 - Identify where users hesitate or backtrack.
@@ -56,7 +60,8 @@ If testers ask for these, capture as feedback. We will not treat their absence a
 
 ### Goal C - Core value proposition
 
-- Validate if users feel "this would be useful in real life" after seeing confirmation.
+- Validate if users feel "this would be useful in real life" after seeing classification + city form link + dashboard.
+- Assess whether multi-LLM comparison panel adds or subtracts from confidence.
 
 **Hypothesis C1:** Users rate value >= 4/5 when asked: "Would you use this to report a local issue?"
 
@@ -66,6 +71,14 @@ If testers ask for these, capture as feedback. We will not treat their absence a
 - Check behavior with denied geolocation and poor network.
 
 **Hypothesis D1:** Classification + submit feedback remains understandable even if API errors occur.
+
+### Goal E - New features
+
+- Validate address autocomplete: do suggestions appear when typing? Is the dropdown clear?
+- Validate city form lookup: does the "Where to submit" card make sense? Do users understand Nexa doesn't submit to the city site?
+- Validate dashboard deletion: is the two-step Delete → Confirm flow intuitive?
+
+**Hypothesis E1:** Users can locate and use autocomplete, city form link, and delete without facilitator guidance.
 
 ---
 
@@ -83,23 +96,25 @@ If testers ask for these, capture as feedback. We will not treat their absence a
 
 ## 5) Environment Setup Checklist (Before Testers Arrive)
 
-1. Start DB from repo root:
-   - `docker compose up -d`
-2. Start app:
-   - `cd nexa`
-   - `npm install` (if needed)
-   - `npm run dev`
-3. Confirm health:
-   - open `http://localhost:3000/api/health`
-4. Verify required env vars are available:
-   - `DATABASE_URL`
+1. Confirm Vercel production deployment is green (or start local):
+   - `cd nexa && npm run dev`
+2. Confirm health:
+   - open `https://<vercel-domain>/api/health` (or `http://localhost:3000/api/health`)
+3. Verify required env vars are available:
+   - `DATABASE_URL` (Neon Postgres)
    - `JWT_SECRET`
    - `OPENAI_API_KEY`
-5. Sanity pass (team member):
+   - `ANTHROPIC_API_KEY`
+   - `GOOGLE_API_KEY`
+4. Sanity pass (team member):
    - register test user
    - login
-   - submit one report end-to-end
-6. Prepare fallback:
+   - submit one report end-to-end (text + photo + location)
+   - verify report appears on `/dashboard`
+   - verify AI comparison panel shows multiple model results
+   - verify "Where to submit" card appears on review step
+   - delete the test report from dashboard
+5. Prepare fallback:
    - 2-3 sample photos ready on desktop in case tester has none
 
 ---
@@ -149,6 +164,8 @@ If testers ask for these, capture as feedback. We will not treat their absence a
 - Can they advance through steps without confusion?
 - Do they understand review and confirmation screens?
 - Do they trust that the report was actually captured?
+- Do they notice the AI classification result and comparison panel?
+- Do they notice the "Where to submit" card and city form link?
 
 ---
 
@@ -163,17 +180,29 @@ If testers ask for these, capture as feedback. We will not treat their absence a
 
 ---
 
-### Task 5 - Location handling and edge case (1-2 min)
+### Task 5 - Location and autocomplete (1-2 min)
 
-**Prompt to tester:** "Try 'Detect' location. If prompted, deny location once, then proceed."
+**Prompt to tester:** "Try 'Detect' location. Then clear it and type an address — do suggestions appear?"
 
 **Observe:**
-- Is fallback path clear when geolocation fails?
-- Do users know how to continue without exact coordinates?
+- Is GPS detect clear? Is fallback path clear when geolocation fails?
+- Do autocomplete suggestions appear when typing? Is the dropdown intuitive?
+- Does picking a suggestion set the GPS coordinates?
 
 ---
 
-### Task 6 - Value and trust debrief (1-2 min)
+### Task 6 - Dashboard and deletion (1-2 min)
+
+**Prompt to tester:** "Go to the dashboard. Can you see your reports? Try deleting one."
+
+**Observe:**
+- Can the user find the dashboard?
+- Is the report history layout clear (category, status, address, timestamp)?
+- Is the two-step Delete → Confirm flow discoverable and intuitive?
+
+---
+
+### Task 7 - Value and trust debrief (1-2 min)
 
 Ask 3 quick questions:
 
@@ -216,7 +245,7 @@ We will capture all actionable feedback as **GitHub Issues** during sessions.
 
 - Type: `bug`, `usability`, `enhancement`, `performance`
 - Severity: `sev/high`, `sev/medium`, `sev/low`
-- Area: `auth`, `report-flow`, `ai-classify`, `location`, `copy`, `trust`
+- Area: `auth`, `report-flow`, `ai-classify`, `location`, `autocomplete`, `dashboard`, `city-form`, `copy`, `trust`
 - Source: `midpoint-testing`
 
 ### Issue title format
@@ -277,7 +306,7 @@ Immediately after testing:
 ## 11) Midpoint Day Checklist
 
 - [ ] Plan is visible to testers (printout or nearby display)
-- [ ] App and DB running
+- [ ] App deployed and healthy (Vercel or local)
 - [ ] At least one fallback test account prepared
 - [ ] Recorder assigned and issue labels ready
 - [ ] Timer ready for each session
