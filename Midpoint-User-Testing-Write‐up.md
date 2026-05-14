@@ -154,5 +154,5 @@ No one needed any hints or got stuck.
 3. **Submission is not the end of the workflow in users' minds.** Users want post-submission visibility (status, timeline, history with detail). We scoped this out of midpoint testing as a future feature.
 
 ### How we will use those insights
-We plan to implement the P0 and P1 requirements that we scoped out as a result of our findings. For our next testing session, we will also focus more on retention intent and dashboard questioning.
+We plan to implement the P0 requirements that we scoped out as a result of our findings. For our next testing session, we will also focus more on retention intent and dashboard questioning.
  
