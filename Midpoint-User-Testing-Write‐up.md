@@ -7,9 +7,7 @@
  
 ## 1) Setup
  
-We ran the test plan documented in the Wiki against the live Vercel build of Nexa during a single midpoint demo session on May 13. Three testers met with the team in person and worked through the task script on their own devices. We left a Zoom call running on a laptop in the room solely to capture an audio recording of the session. After completing the tasks, testers filled out the Google Form ([link](https://docs.google.com/forms/d/e/1FAIpQLSfEg7XtVFfoF8juP1c-MDLciWGzjtTLdtEZnXePVw8GAQRS0g/viewform)) on their own devices. Two of the three testers submitted survey responses.
- 
-The in-person session is the primary evidence source for this write-up. Being in the room let us directly observe where testers hesitated, what they spontaneously asked for, and how they responded to follow-up debrief questions. The audio recording gives us verbatim quotes after the fact. 
+We ran the test plan documented in the Wiki against the live Vercel build of Nexa during a single midpoint demo session on May 13. Three testers met with the team in person and worked through the task script on their own devices. We left a Zoom call running on a laptop in the room solely to capture an audio recording of the session. After completing the tasks, testers filled out the Google Form ([link](https://docs.google.com/forms/d/e/1FAIpQLSfEg7XtVFfoF8juP1c-MDLciWGzjtTLdtEZnXePVw8GAQRS0g/viewform)) on their own devices. Two of the three testers submitted survey responses. The in-person session is the primary evidence source for this write-up. Being in the room let us directly observe where testers hesitated, what they spontaneously asked for, and how they responded to follow-up debrief questions. The audio recording gives us verbatim quotes after the fact. 
 ---
  
 ## 2) Goals and Expected Outcomes
