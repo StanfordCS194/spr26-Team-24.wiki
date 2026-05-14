@@ -1,6 +1,9 @@
 **Project:** Nexa (civic issue reporting app, [nexa-phi-tawny.vercel.app](https://nexa-phi-tawny.vercel.app/))
+
 **Testing date:** May 13, 2026
+
 **Evidence base:** In-person session with 3 testers (audio-recorded via Zoom) plus 2 post-session survey responses
+
 **Companion document:** Midpoint User Testing Plan (Wiki)
  
 ---
