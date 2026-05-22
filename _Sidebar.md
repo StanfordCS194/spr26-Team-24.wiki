@@ -4,3 +4,5 @@
 - [Measure for Success](Measure-For-Success)
 - [Midpoint User Testing Plan](Midpoint-User-Testing-Plan)
 - [Midpoint User Testing Write‐up](Midpoint-User-Testing-Write‐up)
+- [Image Classification](Image-Classification)
+- [Sarah Hashash: Contributions](Sarah-Hashash-Contributions)
