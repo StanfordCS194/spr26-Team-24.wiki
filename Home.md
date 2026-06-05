@@ -14,12 +14,11 @@
 
 ## 🎥 Promo Video
 
-[![Watch the Nexa promo video](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/poster.png)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/Nexa_Promo.mp4)
-
-▶️ **[Watch / download the Nexa promo (MP4 · ~2:38)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/Nexa_Promo.mp4)**
+https://github.com/user-attachments/assets/076aa115-802a-4164-82ea-286d839f0e59
 
 > A 2:38 product promo featuring all five team members, our mission and vision, and a walkthrough of the live web app.
 
+📥 **[Download the promo (MP4)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/Nexa_Promo.mp4)**
 ---
 
 ## SYNOPSIS
