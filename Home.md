@@ -12,6 +12,16 @@
 
 ---
 
+## 🎥 Promo Video
+
+[![Watch the Nexa promo video](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/poster.png)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/Nexa_Promo.mp4)
+
+▶️ **[Watch / download the Nexa promo (MP4 · ~2:38)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/Nexa_Promo.mp4)**
+
+> A 2:38 product promo featuring all five team members, our mission and vision, and a walkthrough of the live web app.
+
+---
+
 ## SYNOPSIS
 
 Nexa is a mobile-first web app that simplifies reporting neighborhood issues to local government. Users submit a photo, voice note, or text description of a problem (e.g., a pothole, illegal dumping, vehicle emissions), and the system uses AI to classify the issue, determine the responsible agency based on GPS and jurisdictional data, and surface the official city 311 / Report-an-Issue page. Reports are stored in a personal dashboard with status tracking so users can follow up without starting from scratch.
