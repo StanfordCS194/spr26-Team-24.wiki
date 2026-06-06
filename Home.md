@@ -14,7 +14,7 @@
 
 ## 🎥 Promo Video
 
-https://github.com/user-attachments/assets/076aa115-802a-4164-82ea-286d839f0e59
+https://github.com/user-attachments/assets/7038aeee-de5c-4386-b1e9-b53dd29da8a8
 
 > A 2:38 product promo featuring all five team members, our mission and vision, and a walkthrough of the live web app.
 
