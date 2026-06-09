@@ -16,11 +16,13 @@
 
 https://github.com/user-attachments/assets/7038aeee-de5c-4386-b1e9-b53dd29da8a8
 
+link: youtube.com/watch?v=veaE9fxVYYg&feature=youtu.be
+
 > A 2:38 product promo featuring all five team members, our mission and vision, and a walkthrough of the live web app.
 
 📥 **[Download the promo (MP4)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/Nexa_Promo.mp4)**
 
-link: youtube.com/watch?v=veaE9fxVYYg&feature=youtu.be
+
 ---
 
 ## SYNOPSIS
