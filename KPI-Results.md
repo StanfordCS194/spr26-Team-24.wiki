@@ -6,11 +6,11 @@ This page records **actual measured values**, not estimates. Numbers come from t
 
 ## 🎥 End-to-end workflow (Playwright recording)
 
-A Playwright run of the complete guest report flow — home → "Report an Issue" → describe (text + photo + location) → AI classify → review → submit → confirmation. Recorded by `e2e/full-workflow.spec.ts` (CI-gated).
+A Playwright run of the complete guest report flow — home → "Report an Issue" → describe (text + photo + location) → AI classify → review → submit → confirmation. Recorded by `e2e/full-workflow.spec.ts` (CI-gated). The clip below plays inline (looping):
 
-<video src="https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/nexa-e2e-workflow-video.webm" controls muted width="720"></video>
+![End-to-end workflow recording](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/nexa-e2e-workflow.gif)
 
-▶️ **[Watch / download the recording (WebM)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/nexa-e2e-workflow-video.webm)** _(if the inline player doesn't load, use this link)_
+▶️ **[Download the full-quality recording (WebM)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/nexa-e2e-workflow-video.webm)** — GitHub wikis don't allow embedded `<video>` players, so the inline preview above is an auto-playing GIF; this link is the original WebM.
 
 ## Score key
 | Score | Meaning |
