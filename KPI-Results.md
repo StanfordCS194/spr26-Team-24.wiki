@@ -1,8 +1,6 @@
 # KPI & OKR Results
 
-This page mirrors [Measure for Success](Measure-For-Success) and records the measured outcome for each OKR Key Result and KPI as of **2026-06-10** on `main`. The original wording (Key Result, Target, Notes) is preserved, and three columns are added: a plain-language **Measured (2026-06-10)** summary, a **Verdict**, and the **Score**, shown next to the **original score** so you can see the progress since the midpoint.
-
-All of the figures behind these summaries come from the offline evaluation harnesses that run in CI on every push, from the committed classification baseline, and from instrumented internal test runs. Nothing was estimated or made up.
+This page mirrors [Measure for Success](Measure-For-Success) and records the measured outcome for each OKR Key Result and KPI as of **2026-06-10** on `main`.
 
 ## Score Key
 
