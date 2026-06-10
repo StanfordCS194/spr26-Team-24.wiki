@@ -67,10 +67,10 @@ KPIs are the leading indicators we watch weekly to see whether the OKRs are tren
 
 ## 🎥 End-to-end workflow (human-paced recording)
 
-A Playwright recording of the complete guest report flow at human pace, using a real pothole photo. It walks from the homepage to "Report an Issue", attaching the photo, describing it, setting the location, letting the AI analyze it, reviewing the result, and submitting through to the confirmation screen. The clip below plays inline and loops:
+A recording of the complete guest report flow at human pace, using a real pothole photo. It walks from the homepage to "Report an Issue", attaching the photo, describing it, setting the location, letting the AI analyze it, reviewing the result, and submitting through to the confirmation screen:
 
 ![End-to-end workflow recording](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/nexa-demo-human.gif)
 
-▶️ **[Download the full-quality recording (WebM)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/nexa-demo-human-video.webm)**. GitHub wikis do not allow embedded video players, so the inline preview above is an auto-playing GIF and this link is the original recording.
+▶️ **[Download the full-quality recording (WebM)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/nexa-demo-human-video.webm)**. 
 
 _Recorded by `e2e/demo-human.spec.ts`. The fast CI-gated version is `e2e/full-workflow.spec.ts`, and either can be reproduced with `npm run test:e2e`._
