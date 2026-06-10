@@ -1,6 +1,6 @@
 # KPI & OKR Results
 
-This page mirrors [Measure for Success](Measure-For-Success) and records the **measured outcome** for each OKR Key Result and KPI as of **2026-06-10** on `main`. The original wording (Key Result, Target, Notes) is preserved; three columns are added — **Measured (2026-06-10)**, **Verdict**, and **Score** (updated).
+This page mirrors [Measure for Success](Measure-For-Success) and records the measured outcome for each OKR Key Result and KPI as of **2026-06-10** on `main`. 
 
 ## Score Key
 
