@@ -63,11 +63,6 @@ KPIs are the leading indicators we watch weekly to see whether the OKRs are tren
 | Submission modalities live | API (Open311), web form (manual assist), email (env-gated Resend), and phone (manual assist) |
 | Observability | health check with a database probe and feature map, structured alert logging, an env-gated error-tracking hook, and deploy-time warnings for missing optional keys |
 
-### How the three midpoint gaps were closed
-- **Time-to-submit** went from "needs midpoint data" to measured and passing. The timing was corrected to capture the real submission, offline reports are now counted, and the time is saved in the database so it is recoverable even without an analytics service.
-- **End-to-end accuracy** went from "submission not automated" to fully automated and measured at the top of the range on our test set.
-- **Coverage** went from below target to clearly above it, using only agencies that were verified against a live source.
-
 ---
 
 ## 🎥 End-to-end workflow (human-paced recording)
