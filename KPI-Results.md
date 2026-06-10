@@ -4,6 +4,14 @@ _Measured against the targets defined in [Measure for Success](Measure-For-Succe
 
 This page records **actual measured values**, not estimates. Numbers come from the offline eval harnesses that run in CI (routing, readiness, boundary validation, coverage) and from committed eval baselines. Where a metric requires live production data (PostHog readings, real submitted reports) and has **not** been collected yet, it is marked **Unverified** rather than guessed — no numbers were fabricated.
 
+## 🎥 End-to-end workflow (Playwright recording)
+
+A Playwright run of the complete guest report flow — home → "Report an Issue" → describe (text + photo + location) → AI classify → review → submit → confirmation. Recorded by `e2e/full-workflow.spec.ts` (CI-gated).
+
+<video src="https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/nexa-e2e-workflow-video.webm" controls muted width="720"></video>
+
+▶️ **[Watch / download the recording (WebM)](https://raw.githubusercontent.com/wiki/StanfordCS194/spr26-Team-24/nexa-e2e-workflow-video.webm)** _(if the inline player doesn't load, use this link)_
+
 ## Score key
 | Score | Meaning |
 |---|---|
