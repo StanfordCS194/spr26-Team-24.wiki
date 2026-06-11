@@ -1,5 +1,7 @@
 # Sarah Hashash: Nexa Contributions
 
+Note: that for a final wiki assume this page is deleted. This page is only kept since
+
 _Stanford CS 194, Spring 2026 (Team 24)_
 
 This page summarizes my individual contributions to the Nexa civic-reporting project, drawn from the GitHub repository (`StanfordCS194/spr26-Team-24`) and the project Wiki. The two-stage classification work (PR #73, still in flight) is intentionally excluded.
