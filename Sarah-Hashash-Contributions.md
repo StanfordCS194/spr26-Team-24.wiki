@@ -1,6 +1,6 @@
 # Sarah Hashash: Nexa Contributions
 
-Note: that for a final wiki assume this page is deleted. This page is only kept since
+Note: Ideally for a final wiki this page would be deleted. This page is only kept since it was mentioned during SGM to just post it to wiki.
 
 _Stanford CS 194, Spring 2026 (Team 24)_
 
